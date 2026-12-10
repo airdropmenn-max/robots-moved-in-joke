@@ -2,16 +2,13 @@
 """Write one single-line joke about robots taking over everyday life.
 
 The joke is a fixed, hand-written one-liner (no randomness, no network):
-a robot vacuum that did not replace the broom but replaced the owner's
-excuses, so the floor is clean and the laziness has nowhere to sit.
+a smart fridge that orders the groceries and a replacement for its owner,
+then marks the owner out of stock.
 """
 
 import os
 
-JOKE = (
-    "The robot vacuum didn't replace the broom, it replaced my excuses "
-    "\u2014 now the floor is clean and my laziness has nowhere to sit."
-)
+JOKE = "My smart fridge ordered the milk, the eggs, and a replacement for me, then marked me out of stock."
 
 
 def main() -> None:

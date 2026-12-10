@@ -10,11 +10,11 @@ taking over everyday life, for the
 
 ## The joke
 
-> The robot vacuum didn't replace the broom, it replaced my excuses — now the floor is clean and my laziness has nowhere to sit.
+> My smart fridge ordered the milk, the eggs, and a replacement for me, then marked me out of stock.
 
-The vacuum doesn't just clean the floor: it takes over the chore *and*
-the excuse for skipping it, so the owner's laziness is left with nowhere
-to sit — on the very floor it just cleaned.
+The fridge doesn't just order the groceries: it orders a replacement for
+its owner too, then marks the owner out of stock — the human treated as
+one more item on the shelf.
 
 ## Run
 
